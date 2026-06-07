@@ -1,4 +1,4 @@
-I tried different methods how to export data from ChessBase, some work better that others. What seem to work seamlesly in all circumstances is the following:
+I tried different methods how to export data from ChessBase, some work better that others. What seem to work seamlesly in all circumstances, even with the Megabase with over 10m games, are the following steps:
 1. In the file browser, select your usual directory where your local databses are located. Do not select "Cloud Databases". 
 <img width="1461" height="635" alt="grafik" src="https://github.com/user-attachments/assets/5ea2d988-95e4-4015-b1c6-035821eb7254" />
 
