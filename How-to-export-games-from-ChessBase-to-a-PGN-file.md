@@ -15,4 +15,5 @@ I tried different methods how to export data from ChessBase, some work better th
 
 9. Copying starts. It may take a white:
 <img width="588" height="440" alt="grafik" src="https://github.com/user-attachments/assets/f852861a-1c4e-4c97-aa1f-f12896f4adda" />
+
  10. When finished, you are done.
