@@ -9,11 +9,10 @@ I tried different methods how to export data from ChessBase, some work better th
 4. Go to the Games view, select all games (Ctrl-A)
 5. Copy the selected games (Ctrl-C). If the database is very large, this may take a few seconds.
 6. Open the newly created database, go to the Games view. It should be empty.
-7. Paste the games (Ctrl-V)
-8. A dialog appears. Confirm the defaults with OK.
+7. Paste the games (Ctrl-V). A dialog appears. Confirm the defaults with OK.
 <img width="730" height="662" alt="grafik" src="https://github.com/user-attachments/assets/0509ca9e-9042-410b-be15-016810218152" />
 
-9. Copying starts. It may take a white:
+8. Copying starts. It may take a white:
 <img width="588" height="440" alt="grafik" src="https://github.com/user-attachments/assets/f852861a-1c4e-4c97-aa1f-f12896f4adda" />
 
- 10. When finished, you are done.
+9. When finished, you are done.
