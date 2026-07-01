@@ -1,26 +1,31 @@
 # Upgrading on Linux
 
-How to upgrade an existing LPDO install on Linux to a newer build **while keeping your database**.
+**Applies to:** upgrading to **v0.5.0 or later** from any **earlier** version, on Linux.
 
-Newer builds run the database as an always-on **system service** (`lpdo-server`) under a dedicated `lpdo` user. That service keeps the database at:
+Starting with **v0.5.0**, LPDO runs the database as an always-on **system service** (`lpdo-server`) under a dedicated `lpdo` user. That service keeps the database at:
 
 ```
 /var/lib/lpdo/.chess-db/chess.db
 ```
 
-Older builds kept the database in your home profile at:
+Versions **before v0.5.0** kept the database in your home profile:
 
 ```
 ~/.chess-db/chess.db
 ```
 
-So if you are upgrading from a build that stored the database in your home directory, you need to move that file into the server's location **once**, after installing the new packages. (If your database is already under `/var/lib/lpdo`, there is nothing to migrate — just install the new packages.)
+Because the location changed, when you upgrade from a pre-v0.5.0 version you must **copy your database across once**. If you don't, v0.5.0 starts with a fresh, empty database at the new location and **your existing games will not appear** after the upgrade.
+
+> ### Your data is not lost
+> The upgrade never touches your old database — it stays exactly where it was, at `~/.chess-db/chess.db`. So if you've **already upgraded** and your games are missing, nothing is gone: just run the steps below now to bring the old database over, and your games reappear. The steps work equally well before or after upgrading.
 
 > The database is a single file (`chess.db`). Copying it preserves all of your games, players and collections.
 
-## 1. Install the new build
+## 1. Install v0.5.0
 
-Install the `.deb` packages from the release. Installing all of them in one command lets the dependencies resolve:
+> Already upgraded and just recovering your games? Skip to **step 2**.
+
+Install the `.deb` packages from the v0.5.0 release. Installing all of them in one command lets the dependencies resolve:
 
 ```bash
 sudo apt install ./lpdo*_amd64.deb

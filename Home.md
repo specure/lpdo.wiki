@@ -4,9 +4,9 @@ Guides for [LPDO](https://github.com/specure/lpdo), the open-source desktop ches
 
 ## Installing & upgrading
 
-- [Upgrading on Linux](Upgrading-on-Linux) — upgrade to a newer build while
-  keeping your database (stop the server, copy `chess.db` to the server's
-  location, start it again).
+- [Upgrading on Linux](Upgrading-on-Linux) — upgrading to **v0.5.0** from an
+  earlier version: migrate your database to the new server location so your
+  games still show (and how to recover them if you've already upgraded).
 
 ## How-to
 
