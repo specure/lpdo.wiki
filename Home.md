@@ -8,6 +8,12 @@ Guides for [LPDO](https://github.com/specure/lpdo), the open-source desktop ches
   earlier version: migrate your database to the new server location so your
   games still show (and how to recover them if you've already upgraded).
 
+## Reference databases
+
+- [Reference databases & wizard defaults](Reference-databases-and-wizard-defaults) —
+  what reference sources the setup wizard enables by default (Ajedrez + TWIC +
+  Lichess Broadcasts), and why.
+
 ## How-to
 
 - [Merging duplicate players](Merging-duplicate-players) — combine the same
