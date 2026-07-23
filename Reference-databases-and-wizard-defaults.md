@@ -47,6 +47,21 @@ Lichess broadcast games are already in TWIC, so Lichess adds a large set of even
 (including club/junior tournaments) that TWIC doesn't compile. TWIC is the
 higher-quality core; Lichess broadens the coverage.
 
+## How many new games per month?
+
+The "kept up to date" default brings in roughly (as of mid‑2026):
+
+| updates | new games / month |
+|---|---|
+| TWIC only | ~28,500 |
+| Lichess Broadcasts only | ~29,400 |
+| **TWIC + Lichess (recommended)** | **~49,400** |
+
+The combined figure isn't the sum — TWIC and Lichess share about 8,600 games a
+month, so after de-duplication Lichess adds roughly **+20,900 unique games/month**
+on top of TWIC. The exact number varies with the tournament calendar (busier in
+summer and year-end).
+
 ## Full detail
 
 The complete analysis — measurements, per-year coverage tables, and licensing — is
