@@ -25,6 +25,27 @@ Because the location changed, when you upgrade from a pre-v0.5.0 version you mus
 
 > Already upgraded and just recovering your games? Skip to **step 2**.
 
+### First, remove the old package
+
+Before **v0.5.0**, LPDO shipped as a **single `lpdo` package** that owned the program file `/usr/bin/chess-db`. From v0.5.0 the packaging is **split into three** (`lpdo-cli`, `lpdo-server`, `lpdo`), and `chess-db` now belongs to **`lpdo-cli`**.
+
+If the old `lpdo` package is still installed, the install **fails** — two packages can't own the same file — with an error like:
+
+```
+dpkg: error processing archive .../lpdo-cli_*.deb (--unpack):
+ trying to overwrite '/usr/bin/chess-db', which is also in package lpdo 0.3.0
+```
+
+(The version shown depends on what you had — e.g. `lpdo 0.3.0` or `0.4.0`. A follow-up "broken pipe"/`gzip` error is just fallout from this same conflict, not a separate problem.)
+
+Remove the old package first. This removes only the **program** — **not your database**, which lives in your home directory (`~/.chess-db`) and is left untouched:
+
+```bash
+sudo apt purge lpdo
+```
+
+### Then install v0.5.0
+
 Install the `.deb` packages from the v0.5.0 release. Installing all of them in one command lets the dependencies resolve:
 
 ```bash
