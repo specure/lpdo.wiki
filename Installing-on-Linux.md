@@ -59,4 +59,4 @@ You have to repeat this for every new release — the repository method above is
 
 The old single `lpdo` package (before v0.5.0) owned `/usr/bin/chess-db`. Installing through the repository (v0.13.1 or later) **removes it automatically** — no manual step needed.
 
-You do, however, need to **migrate your database once**, because the storage location changed from your home directory to the server's `/var/lib/lpdo`. See **[Upgrading on Linux](Upgrading-on-Linux)**.
+You do, however, need to **migrate your database once**, because the storage location changed from your home directory to the server's `/var/lib/lpdo`. See **[Upgrading from before v0.5.0](Upgrading-from-before-v0.5.0)**.

@@ -7,9 +7,10 @@ Guides for [LPDO](https://github.com/specure/lpdo), the open-source desktop ches
 - [Installing on Linux](Installing-on-Linux) — add the LPDO **apt repository** and
   install, so updates become a plain `sudo apt update && sudo apt upgrade` (or grab
   the `.deb` files manually).
-- [Upgrading on Linux](Upgrading-on-Linux) — upgrading to **v0.5.0** from an
-  earlier version: migrate your database to the new server location so your
-  games still show (and how to recover them if you've already upgraded).
+- [Upgrading from before v0.5.0](Upgrading-from-before-v0.5.0) — only if you're
+  coming from a **pre-v0.5.0** version: migrate your database to the new server
+  location so your games still show (and how to recover them if you've already
+  upgraded).
 
 ## Reference databases
 
