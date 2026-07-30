@@ -25,6 +25,12 @@ Because the location changed, when you upgrade from a pre-v0.5.0 version you mus
 
 > Already upgraded and just recovering your games? Skip to **step 2**.
 
+> **The easy way — the APT repository.** The recommended way to install is now the
+> [LPDO apt repository](Installing-on-Linux). From **v0.13.1** it removes the old
+> `lpdo` package for you automatically, so you can **skip the manual "remove the old
+> package" step below** and go straight to the database migration (step 2). The
+> manual `.deb` steps below still apply if you install the standalone files.
+
 ### First, remove the old package
 
 Before **v0.5.0**, LPDO shipped as a **single `lpdo` package** that owned the program file `/usr/bin/chess-db`. From v0.5.0 the packaging is **split into three** (`lpdo-cli`, `lpdo-server`, `lpdo`), and `chess-db` now belongs to **`lpdo-cli`**.
