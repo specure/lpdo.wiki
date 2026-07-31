@@ -18,6 +18,13 @@ Guides for [LPDO](https://github.com/specure/lpdo), the open-source desktop ches
   what reference sources the setup wizard enables by default (Ajedrez + TWIC +
   Lichess Broadcasts), and why.
 
+## Analysis
+
+- [Move-quality marks, Replies & Strong](Move-quality-marks-Replies-and-Strong) —
+  what the engine panel's `!`/`?` marks and the **Replies**/**Strong** columns mean
+  (for chessdb.cn and Lichess/Stockfish), the reverse-engineered thresholds, and
+  how caching + the reload button work.
+
 ## How-to
 
 - [Merging duplicate players](Merging-duplicate-players) — combine the same
