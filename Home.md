@@ -17,6 +17,8 @@ Guides for [LPDO](https://github.com/specure/lpdo), the open-source desktop ches
 - [Reference databases & wizard defaults](Reference-databases-and-wizard-defaults) —
   what reference sources the setup wizard enables by default (Ajedrez + TWIC +
   Lichess Broadcasts), and why.
+- [Import performance](Import-performance) — how long importing ChessBase
+  Megabase takes, step by step, on a laptop and a desktop-class server.
 
 ## Analysis
 
